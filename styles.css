@@ -1,0 +1,91 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&display=swap');
+
+* { 
+
+    box-sizing: border-box;
+
+}
+
+
+
+    body {
+      font-family: 'Lilita One', Arial, sans-serif;
+      height: 100%;
+      padding: 0;
+      text-align: center;
+      color: #fff;
+      background-color: #9c7979;
+    }
+
+    h1 {
+      padding: 0;
+      font-family: 'Lilita One', Arial, sans-serif;
+      font-size: 64px;
+      margin-bottom: 50px;
+    }
+
+    h2 {
+      padding: 0;
+      font-family: 'Lilita One', Arial, sans-serif;
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+
+    h3 {
+      margin: 150px;
+      padding: 0;
+      font-family: 'Lilita One', Arial, sans-serif;
+      font-size: 24px;
+      margin-bottom: 10px;
+    }
+
+    .lilita-one-regular {
+    font-family: "Lilita One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    }
+
+    .chasing-video {
+      width: 50%;
+      height: auto;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+
+    .dollbox-image {
+      width: 50%;
+      height: auto;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    .love-between-the-fleas-and-plaque-video {
+      width: 75%;
+      height: auto;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    .music-player-embed {
+      width: 75%;
+      height: 600px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    .bunny-bopper-embed {
+      width: 75%;
+      height: 600px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    .petunias-safari-scurry-video {
+      width: 75%;
+      height: auto;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
